@@ -44,6 +44,7 @@
 <img src="https://skillicons.dev/icons?i=css"/>
 <img src="https://skillicons.dev/icons?i=js"/>
 <img src="https://skillicons.dev/icons?i=react"/>
+<img src="https://skillicons.dev/icons?i=materialui"/>
 <img src="https://skillicons.dev/icons?i=nextjs"/>
 <img src="https://skillicons.dev/icons?i=tailwind"/>
 </div>
